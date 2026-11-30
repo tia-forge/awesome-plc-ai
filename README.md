@@ -96,6 +96,7 @@ Skills, prompts and rule packs are where the working practice lives: how an agen
 - [plc-automation-skill](https://github.com/Michaelr1985/plc-automation-skill) - Source-available. A Codex skill pack for PLC automation tasks.
 - [phobic-iec-61131-3-skill](https://github.com/phobicdotno/phobic-iec-61131-3-skill) - Source-available, ~2★. Claude Code plug-in with IEC 61131-3 rules and conventions.
 - [codesys-modifier-skill](https://github.com/KRST-Kerstin/codesys-modifier-skill) - Source-available. A Claude skill that exports PLCopen XML, modifies it and re-imports the result.
+- [Tia-Portal-CLI](https://github.com/Codyte/Tia-Portal-CLI) - Commercial, closed source (14-day free trial); vendor entry, disclosed in the PR. Command line plus agent skill that lets any terminal-capable agent (Claude Code, Codex, GitHub Copilot, Cursor) drive TIA Portal V19 to V21 through Openness: 351 JSON verbs for blocks, tags, hardware, compile and WinCC Unified, writes are a dry run until `--apply`. Not an MCP server; Windows only; needs a licensed TIA Portal with Openness.
 
 ## Engineering copilots, code intelligence and Industrial DevOps
 
