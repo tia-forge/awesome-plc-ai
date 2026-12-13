@@ -123,6 +123,7 @@ Where the honest wins are. An agent that can lint, review and prove its output i
 - [OpenPLC](https://github.com/thiagoralves/OpenPLC_v3) - Open source (GPL-3.0), ~1.5k★. Open-source software PLC runtime widely used for learning and test rigs. The v3 repository is archived; kept here as the reference implementation of an open PLC runtime.
 - [PLCnext Community](https://www.plcnext-community.net/) - Vendor ecosystem (Phoenix Contact). Linux-based, software-defined controller platform with a public developer community; a virtual PLC can host AI workloads next to the control program.
 - [Neuron Industries](https://neuronindustries.com/) - Commercial, announced for 2027. AI-native controller positioning itself against the PLC itself: natural-language logic compiled to deterministic real-time Python, high scan rates, built-in IDE, HMI and historian.
+- [EIW PLCWork](https://electro-industrial-works.github.io/EIW-Automation-Releases/en/products/plcwork/) - Commercial (freeware). A Ladder simulator that imports PWL v1 drafted with external AI and verifies simulated I/O. Windows 11 x64.
 
 ## Vendor engineering agents
 
